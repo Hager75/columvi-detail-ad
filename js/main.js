@@ -8,12 +8,7 @@ const setMainContentVisibility = (page, display) => {
   ACTIVE_MAIN_PAGE[page]?.forEach((item) => {
     item.style.display = display;
   });
-};
-
-const openModal = () => {
-  MODAL.showModal();
-  MODAL.focus();
-  pauseAllVideos();
+  MAIN_WRAPPER.style.background = MAIN_WRAPPER_IMAGE_STYLE[page];
 };
 
 function pauseAllVideos() {
@@ -22,101 +17,71 @@ function pauseAllVideos() {
   });
 }
 
-function showSlide(index) {
-  PATIENT_INFO_MODAL[currentPatientProfile][currentSlide].classList.remove(
-    "active"
-  );
-  currentSlide = index;
-  PATIENT_INFO_MODAL[currentPatientProfile][currentSlide].classList.add(
-    "active"
-  );
-}
-
-NEXT_BTN_SLIDE.addEventListener("click", () => {
-  const nextSlide =
-    (currentSlide + 1) % PATIENT_INFO_MODAL[currentPatientProfile].length;
-  showSlide(nextSlide);
-});
-
-PREV_BTN_SLIDE.addEventListener("click", () => {
-  const prevSlide =
-    (currentSlide - 1 + PATIENT_INFO_MODAL[currentPatientProfile].length) %
-    PATIENT_INFO_MODAL[currentPatientProfile].length;
-  showSlide(prevSlide);
-});
-
-MODAL.addEventListener("close", () => {
-  PATIENT_INFO_MODAL[currentPatientProfile][currentSlide].classList.remove(
-    "active"
-  );
-  currentSlide = 0;
-});
-
-HEMATOLOGY_BTNS.forEach((btn) => {
+POWER_BTNS.forEach((btn) => {
   btn.addEventListener("click", function (e) {
     if (currentPage === 3) {
       switchPage(MAIN_PAGE, NAV_PAGE);
-    } else if (currentPage > 4 && currentPage < 9) {
+    } else if (currentPage > 4 && currentPage < 10) {
       setMainContentVisibility(currentPage, "none");
     }
     currentPage = 4;
-    HEMATOLOGY_BTNS_ACTIVE?.classList.add("active");
+    POWER_BTNS_ACTIVE?.classList.add("active");
     setMainContentVisibility(currentPage, "flex");
     pauseAllVideos();
   });
 });
 
-MECHANISM_BTNS.forEach((btn) => {
+MOA_BTNS.forEach((btn) => {
   btn.addEventListener("click", function (e) {
     if (currentPage === 3) {
       switchPage(MAIN_PAGE, NAV_PAGE);
-    } else if (currentPage > 3 && currentPage < 9) {
+    } else if (currentPage > 3 && currentPage < 10) {
       setMainContentVisibility(currentPage, "none");
     }
     currentPage = 5;
-    MECHANISM_ACTIVE?.classList.add("active");
+    MOA_ACTIVE?.classList.add("active");
     setMainContentVisibility(currentPage, "flex");
     pauseAllVideos();
   });
 });
 
-PATIENT_BTNS.forEach((btn) => {
+SECOND_LINE_DATA_BTNS.forEach((btn) => {
   btn.addEventListener("click", function (e) {
     if (currentPage === 3) {
       switchPage(MAIN_PAGE, NAV_PAGE);
-    } else if (currentPage > 3 && currentPage < 9) {
+    } else if (currentPage > 3 && currentPage < 10) {
       setMainContentVisibility(currentPage, "none");
     }
     currentPage = 6;
-    PATIENT_ACTIVE?.classList.add("active");
+    SECOND_LINE_DATA_ACTIVE?.classList.add("active");
     setMainContentVisibility(currentPage, "flex");
     pauseAllVideos();
   });
 });
 
-PFS_BTNS.forEach((btn) => {
+THIRD_LINE_DATA_BTNS.forEach((btn) => {
   btn.addEventListener("click", function (e) {
     if (currentPage === 3) {
       switchPage(MAIN_PAGE, NAV_PAGE);
-    } else if (currentPage > 3 && currentPage < 9) {
+    } else if (currentPage > 3 && currentPage < 10) {
       setMainContentVisibility(currentPage, "none");
     }
     currentPage = 7;
-    PFS_ACTIVE?.classList.add("active");
+    THIRD_LINE_DATA_ACTIVE?.classList.add("active");
     setMainContentVisibility(currentPage, "flex");
     pauseAllVideos();
   });
 });
 
-YEARS_BTNS.forEach((btn) => {
+CRS_BTNS.forEach((btn) => {
   btn.addEventListener("click", function (e) {
     if (currentPage === 3) {
       switchPage(MAIN_PAGE, NAV_PAGE);
-    } else if (currentPage > 3 && currentPage < 9) {
+    } else if (currentPage > 3 && currentPage < 10) {
       setMainContentVisibility(currentPage, "none");
     }
-    currentPage = 8;
-    YEARS_ACTIVE?.classList.add("active");
+    currentPage = 9;
+    CRS_ACTIVE?.classList.add("active");
     setMainContentVisibility(currentPage, "flex");
     pauseAllVideos();
   });
@@ -150,7 +115,7 @@ NEXT_BTNS.forEach((btn) => {
       currentPage++;
       ACTIVE_BTNS[currentPage].classList.add("active");
       setMainContentVisibility(currentPage, "flex");
-    } else if (currentPage > 3 && currentPage < 8) {
+    } else if (currentPage > 3 && currentPage < 9) {
       setMainContentVisibility(currentPage, "none");
       ACTIVE_BTNS[currentPage].classList.remove("active");
       currentPage++;
@@ -172,7 +137,7 @@ PREV_BTNS.forEach((btn) => {
       ACTIVE_BTNS[currentPage].classList.remove("active");
       setMainContentVisibility(currentPage, "none");
       currentPage--;
-    } else if (currentPage > 4 && currentPage < 9) {
+    } else if (currentPage > 4 && currentPage < 10) {
       setMainContentVisibility(currentPage, "none");
       ACTIVE_BTNS[currentPage].classList.remove("active");
       currentPage--;
@@ -183,42 +148,6 @@ PREV_BTNS.forEach((btn) => {
   });
 });
 
-function closeDialog() {
-  mainDialog.classList.add("is-closing");
-
-  mainDialog.addEventListener(
-    "transitionend",
-    () => {
-      mainDialog.close();
-      mainDialog.classList.remove("is-closing");
-    },
-    { once: true }
-  );
-}
-
-FIRST_PATIENT.addEventListener("click", function (e) {
-  currentPatientProfile = 1;
-  PATIENT_INFO_MODAL[currentPatientProfile][currentSlide].classList.add(
-    "active"
-  );
-  openModal();
-});
-
-SECOND_PATIENT.addEventListener("click", function (e) {
-  currentPatientProfile = 2;
-  openModal();
-  PATIENT_INFO_MODAL[currentPatientProfile][currentSlide].classList.add(
-    "active"
-  );
-});
-
-THIRD_PATIENT.addEventListener("click", function (e) {
-  currentPatientProfile = 3;
-  openModal();
-  PATIENT_INFO_MODAL[currentPatientProfile][currentSlide].classList.add(
-    "active"
-  );
-});
 
 function preloadAssets() {
   return new Promise((resolve) => {

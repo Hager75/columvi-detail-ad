@@ -108,11 +108,18 @@ body {
 
 .qr-bottom {
   width: 4.5%;
+  margin-left: 1rem;
 }
 
 .ref-middle {
   text-align: end;
   align-self: end;
+  padding: 0rem 1rem;
+}
+
+.ref-product {
+  max-width: 85%;
+  /* padding-top: 0.3rem; */
 }
 
 .landing-page .button-container {
@@ -137,7 +144,7 @@ body {
 .prestart-page {
   height: 100%;
   width: 100%;
-  background: url('../images/blue-bg-02.png');
+  background: url('../images/bg-1.png');
   background-position: center;
   background-size: 100% 100%;
   display: flex;
@@ -153,8 +160,12 @@ body {
 }
 
 .prestart__logo {
-  width: 30%;
-  padding: 1rem 1rem 1rem 3rem;
+  width: 38%;
+  padding: 1rem 2rem;
+  /* display: flex; */
+  /* align-items: flex-end; */
+  justify-content: flex-end;
+  margin-left: auto;
 }
 
 .prestart__header-logo {
@@ -173,7 +184,7 @@ body {
   align-items: center;
   height: 100%;
   width: 100%;
-  background: url('../images/gr-03.png');
+  background: url('../images/bg-2.png');
   background-position: center;
   background-size: 100% 100%;
   display: flex;
@@ -220,31 +231,30 @@ body {
   cursor: pointer;
 }
 
-.hematology-portfolio {
-  /* background-color: aqua; */
+.power-ready {
   left: 0;
   top: 0;
 }
 
-.mechanism-action {
+.moa {
   /* background-color: red; */
   left: 21.5%;
   top: 0;
 }
 
-.patient-profile {
+.second-line-data {
   /* background-color: violet; */
   left: 43.5%;
   top: 0;
 }
 
-.pfs {
+.third-line-data-btns {
   /* background-color: blue; */
   right: 19%;
   top: 0;
 }
 
-.years-data {
+.crs-management {
   /* background-color: brown; */
   right: -4%;
   top: 0;
@@ -291,6 +301,10 @@ body {
       #f7f6f6 0%,
       #ffffff 20%,
       #ffffff 100%);
+  /* background: url('../images/bg-main-07.png'); */
+  background-position: center;
+  background-size: 100% 100%;
+
   flex: 1 1 auto;
   min-height: 0;
   display: flex;
@@ -321,8 +335,8 @@ body {
 
 .main__right-logo,
 .nav__right-logo {
-  width: 13%;
-  max-width: 23dvh;
+  width: 20%;
+  max-width: 27dvh;
 }
 
 .main__left-logo,
@@ -343,37 +357,89 @@ body {
   text-align: end;
 }
 
-.main__header-text .hematology-items,
-.main__header-text .mechanism-items {
+.main__header-text .power-items {
   width: 30%;
   max-width: 55dvh;
 }
 
-.main__header-text .patient-items {
-  width: 23%;
+.main__header-text .moa-items {
+  width: 14%;
+  max-width: 55dvh;
 }
 
-.main__content .patient-items {
+.main__header-text .second-line-data-items {
+  width: 20%;
+}
+
+.main__content .second-line-data-items {
+  /* justify-content: space-between; */
+  max-width: 150dvh;
+  /* width: 99%; */
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.main__header-text .third-line-data-items {
+  width: 20%;
+}
+
+
+.main__header-text .crs-items {
+  width: 25%;
+}
+
+.third-line-data-container {
+  display: flex;
+  align-items: end;
   justify-content: space-between;
+  width: 100%;
 }
 
-.main__header-text .pfs-items {
-  width: 11.5%;
+.third-line-data-container-sm {
+  gap: 2rem;
 }
 
-.main__content .pfs-items {
-  gap: 1.5rem;
+.third__graph-wrap {
+  max-width: 57dvh;
 }
 
-.main__header-text .years-items {
-  width: 21%;
+.third__graph-wrap-sm {
+  max-width: 65dvh;
 }
 
-/* .main__header-text {
-  width: 23%;
-  width: 11%;
-  width: 21%;
-} */
+.third-text {
+  font-size: 0.55rem;
+}
+
+.third-text__first {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.third-text__first-sm {
+  font-size: 0.45rem;
+}
+
+.qr-container {
+  padding-bottom: 1rem;
+  margin-top: 1rem;
+  gap: 1rem;
+  font-size: 0.45rem;
+}
+
+.left-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.qr-1 {
+  width: 29%;
+}
+
+.qr-2 {
+  width: 20%;
+}
 
 .home-btn {
   width: 4%;
@@ -396,11 +462,72 @@ body {
   opacity: 0;
 }
 
-.first-btn  { left: 0%; }
-.second-btn { left: 20%; }
-.third-btn  { left: 40%; }
-.fourth-btn { left: 60%; }
-.fifth-btn  { left: 80%; }
+.first-btn {
+  left: 0%;
+}
+
+.second-btn {
+  left: 20%;
+}
+
+.third-btn {
+  left: 40%;
+}
+
+.fourth-btn {
+  left: 60%;
+}
+
+.fifth-btn {
+  left: 80%;
+}
+
+.crs-container {
+  flex-direction: column;
+}
+
+.crs-footer {
+  font-size: 0.45rem;
+}
+
+.crs__img-container {
+  max-width: 120dvh;
+  margin: 0 auto;
+}
+
+.crs-footer .crs__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.45rem;
+  font-family: var(--font-light);
+}
+
+.crs-footer .crs__footer a {
+  text-decoration: none;
+}
+
+.crs-footer .qr-top {
+  width: 4.5%;
+  padding-left: 1rem;
+
+}
+
+.crs-footer .qr-bottom {
+  width: 2.5%;
+  margin-left: 1rem;
+}
+
+.crs-footer .ref-middle {
+  text-align: end;
+  align-self: end;
+  padding: 0rem 1rem;
+}
+
+.crs-footer .ref-product {
+  max-width: 85%;
+  /* padding-top: 0.3rem; */
+}
 
 /* .first-btn {
   left: 0%;
@@ -432,76 +559,7 @@ body {
   left: 80.5%;
 } */
 
-.patient-info {
-  width: calc(100% / 3);
-  max-width: 45dvh;
-  padding: 1rem;
-  cursor: pointer;
-}
 
-
-.main-dialog {
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  max-height: none;
-  padding: 0;
-  border: 0;
-  margin: 0;
-  opacity: 0;
-  transform: scale(0.95);
-  transition:
-    opacity 0.3s ease,
-    transform 0.3s ease,
-    display 0.3s allow-discrete;
-  outline: none;
-
-}
-
-.main-dialog[open] {
-  opacity: 1;
-  transform: scale(1);
-}
-
-.main-dialog.is-closing {
-  opacity: 0;
-  transform: scale(0.95);
-}
-
-.main-dialog.is-closing::backdrop {
-  background: rgb(0 0 0 / 0%);
-}
-
-.main-dialog::backdrop {
-  transition:
-    display 0.3s allow-discrete;
-}
-
-.dialog-main__content {
-  align-self: baseline;
-}
-
-.patient-1-items,
-.patient-2-items,
-.patient-3-items {
-  max-width: 115dvh;
-  margin: auto;
-}
-
-.patient-slider {
-  position: relative;
-  overflow: hidden;
-}
-
-.patient-slide {
-  display: none;
-  width: 100%;
-}
-
-.patient-slide.active {
-  display: block;
-  animation: slideIn 0.5s ease-in-out;
-}
 
 @keyframes slideIn {
   from {
@@ -566,13 +624,14 @@ body {
    RESPONSIVE
    ============================================ */
 
-/* Landscape phones / small laptops ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â keep 3 columns, shrink gaps */
+/* Landscape phones / small laptops ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â keep 3 columns, shrink gaps */
 @media (max-width: 1024px) and (orientation: landscape) {
   html {
     font-size: 11px !important;
   }
 
-  .main__logo-container, .nav__logo-container {
+  .main__logo-container,
+  .nav__logo-container {
     padding: 1rem 2rem;
   }
 }
@@ -817,4 +876,23 @@ body {
 
 .d-none {
   display: none;
+}
+
+.w-50 {
+  max-width: 50%;
+}
+
+.mb-1 {
+  margin-bottom: 0.5rem;
+}
+
+.m-03 {
+  margin: 0.3rem 0;
+}
+
+.code {
+  position: absolute;
+  right: 1%;
+  top: 65%;
+  width: 0.3%;
 }
