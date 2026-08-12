@@ -90,6 +90,7 @@ body {
   justify-content: space-between;
   color: #ffffff;
   font-size: 0.55rem;
+  line-height: 1;
   margin-top: auto;
   padding: 0 2rem 1rem;
   font-family: var(--font-light);
@@ -364,11 +365,12 @@ body {
 
 .main__header-text .moa-items {
   width: 14%;
-  max-width: 55dvh;
+  max-width: 28dvh;
 }
 
 .main__header-text .second-line-data-items {
   width: 20%;
+  max-width: 41dvh;
 }
 
 .main__content .second-line-data-items {
@@ -381,11 +383,13 @@ body {
 
 .main__header-text .third-line-data-items {
   width: 20%;
+  max-width: 41dvh;
 }
 
 
 .main__header-text .crs-items {
   width: 25%;
+  max-width: 58dvh;
 }
 
 .third-line-data-container {
@@ -400,7 +404,7 @@ body {
 }
 
 .third__graph-wrap {
-  max-width: 57dvh;
+  max-width: 55dvh;
 }
 
 .third__graph-wrap-sm {
@@ -408,7 +412,8 @@ body {
 }
 
 .third-text {
-  font-size: 0.55rem;
+  font-size: 0.45rem;
+  line-height: 1;
 }
 
 .third-text__first {
@@ -419,6 +424,7 @@ body {
 
 .third-text__first-sm {
   font-size: 0.45rem;
+  line-height: 1;
 }
 
 .qr-container {
@@ -426,6 +432,7 @@ body {
   margin-top: 1rem;
   gap: 1rem;
   font-size: 0.45rem;
+  line-height: 1;
 }
 
 .left-container {
@@ -500,6 +507,7 @@ body {
   align-items: center;
   justify-content: space-between;
   font-size: 0.45rem;
+  line-height: 1;
   font-family: var(--font-light);
 }
 
@@ -636,9 +644,9 @@ body {
   }
 }
 
-@media (max-width: 900px) and (orientation: landscape) {
+@media (max-width: 1000px) and (orientation: landscape) {
   html {
-    font-size: 9px !important;
+    font-size: 8px !important;
   }
 }
 
